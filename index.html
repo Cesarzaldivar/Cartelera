@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartelera</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container min-vh-100 d-flex flex-column align-items-center justify-content-center text-center">
+        <h1 class="mb-3 text-light">¡Bienvenidos al cine!</h1>
+        <p class="mb-4 text-light">
+            Para que el espectador tenga una mejor experiencia, se recomendará una película
+            dependiendo de su género favorito y su edad.
+        </p>
+        <div class="card card-dark text-light">
+            <div class="card-body">
+                <div class="mb-5">
+                    <p class="text-center fw-bold fs-3">Coloca tu edad:</p>
+                    <input type="number" id="textoEdad" class="fw-bold input-group-text w-100 min=" 1" max="99">
+                </div>
+                <div class="botones mb-5 d-flex justify-content-between m-2">
+                    <button onclick="recomendar('accion')" class="btn btn-outline-secondary m-2">Acción</button>
+                    <button onclick="recomendar('comedia')" class="btn btn-outline-secondary m-2">Comedia</button>
+                    <button onclick="recomendar('drama')" class="btn btn-outline-secondary m-2">Drama</button>
+                    <button onclick="recomendar('animacion')" class="btn btn-outline-secondary m-2">Animación</button>
+                </div>
+                <div>
+                    <h3 class="text-center" id="recomenacion">---</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

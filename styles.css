@@ -1,0 +1,17 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to right bottom, #0F172A, #4C1D95, #020617);
+}
+
+.card-dark {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+button{
+    transition:transform 0.3 ease;
+}
+
+button:active{
+    transform: scale(1.2);
+}
